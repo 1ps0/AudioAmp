@@ -1,0 +1,23 @@
+[package]
+name = "audio-amp-core"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "audio_amp_core"
+path = "core/src/lib.rs"
+crate-type = ["staticlib", "rlib"]
+
+[[test]]
+name = "audio_quality"
+path = "core/tests/audio_quality.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+opt-level = 1

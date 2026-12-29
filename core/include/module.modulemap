@@ -1,0 +1,5 @@
+module CAudioAmpCore {
+    header "audio_amp_core.h"
+    link "audio_amp_core"
+    export *
+}
