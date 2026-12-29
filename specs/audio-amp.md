@@ -80,9 +80,9 @@ Checked 2026-12-29 on macOS 15.7.3, AirPods Pro at 48 kHz, with `./scripts/test.
 - First use, from listening to in control: about 350 ms.
 - A muted output delivers silence to taps, so the app does not listen or warn while muted.
 
+Confirmed by Alex in the running app: the panel sliders and the volume keys work.
+
 Not checked yet:
 
-- Volume keys and overlay with real key presses (needs Accessibility permission).
-- Dragging sliders in the live menu bar panel; only its rendering was checked.
 - Boost quality by ear, and output captured after the device.
 - Switching outputs while routed, sleep and wake, HDMI output, Safari grouping, launch at login.
